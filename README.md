@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-visakhapatnam-resume-template?ref=github)
 
-![IIM Visakhapatnam Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b54-7462-735f-b3ac-b22648862d95/1796829773246.webp)
+![IIM Visakhapatnam Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b54-7462-735f-b3ac-b22648862d95/1796829773246.webp)
 
 [Download the sample PDF](iim-visakhapatnam-resume-template.pdf)
 
